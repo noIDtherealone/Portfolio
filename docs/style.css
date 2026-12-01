@@ -72,6 +72,17 @@ img {
     border: 2px solid #00ff00;
     height:auto;
     margin:0 auto;
+    transition: transform 0.3s ease;
+}
+img:hover {
+    transform: scale(1.5);
+    position: relative;
+    z-index: 1000;
+
+    box-shadow:
+        0 0 20px #00ff00,
+        0 0 40px #00ff00,
+        0 0 60px #00ff00;
 }
 .center-photo {
     text-align: center;
@@ -112,6 +123,7 @@ p{
     padding: 0.5em;
     margin: 1em;
     border: 2px solid #00ff00;
+
 
 }
 .featureBlockye {
